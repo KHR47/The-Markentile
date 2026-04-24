@@ -1,0 +1,10 @@
+User Name : khan
+Brinjal--- 0 piece---0.0 tk.
+Carrot---0 piece---0.0 tk.
+Cucumber---1 piece---35.0 tk.
+Potato---1 piece---25.0 tk.
+Onion---javax.swing.JFrame[frame0,0,0,1200x800,hidden,layout=java.awt.BorderLayout,title=,resizable,normal,defaultCloseOperation=HIDE_ON_CLOSE,rootPane=javax.swing.JRootPane[,7,30,1186x763,layout=javax.swing.JRootPane$RootLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=16777673,maximumSize=,minimumSize=,preferredSize=],rootPaneCheckingEnabled=true] piece---0.0 tk.
+Tomato---0 piece---0.0 tk.
+Sweet Potato---0 piece---0.0 tk.
+Garlic---0 piece---0.0 tk.
+Total= 60.0 tk.
